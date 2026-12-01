@@ -1,4 +1,4 @@
-[[RhyGen]]
+[[Rhygen Server]]
 
 AWS Alternates - Railway or some other Euro brand. Don't, it's not the best move to move over,
 

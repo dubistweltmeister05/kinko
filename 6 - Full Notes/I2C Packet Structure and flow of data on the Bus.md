@@ -1,4 +1,4 @@
-[[RhyGen]]
+[[Rhygen Firmware]]
 
 We have an issue while constructing the PAL, and there needs to be something that's done about it. 
 

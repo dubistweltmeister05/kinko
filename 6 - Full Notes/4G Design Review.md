@@ -1,4 +1,4 @@
-[[RhyGen]]
+[[Rhygen Firmware]]
 # 4G Pipeline: High-Level Overview
 
 This document outlines the state machine progression and AT command sequence used in the `ec200_driver.c` for initializing the 4G module, configuring SMS, establishing a data connection, and publishing MQTT telemetry.

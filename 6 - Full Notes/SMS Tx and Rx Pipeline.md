@@ -1,4 +1,4 @@
-[[RhyGen]]
+[[Rhygen Firmware]]
 
 ## RX Pipeline
 Everything that is to be received from the MODEM and made available for the MCU to process is handled in the `ec200_uart_rx_cb` function. EACH command is either Acknowledged with an OK or ERROR response from the Modem, so we store that in the `dev->cmd_ack` and `dev->cmd_ok` fields. Both these fields are set as false whenever a command OR a string is sent to the Modem via UART, so that the responses can properly acknowledge them in the callback. 

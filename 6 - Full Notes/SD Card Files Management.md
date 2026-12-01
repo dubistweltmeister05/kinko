@@ -1,4 +1,4 @@
-[[RhyGen]]
+[[Rhygen Firmware]]
 [[Blog Topics]]
 
 # The Problem

@@ -11,10 +11,10 @@
 - [ ] Interfacing with SPI Displays via TouchGFX - what's actually going on here?
 - [ ] SQLite DBs and the WAL method - How did I use this to log incoming data via MQTT.  
 - [ ] ART Accelerator In STM Processors
+- [ ] Differences between Sector-Write Flash and Page-Write Flash memories. 
 
 
 ## Personal
 - [ ] Delivering a lecture at my alma matter to show kids what I wished I knew back then
 - [ ] The NEED for being physically fit
 - [ ] Money. I hate you, but man oh man do I need you
-- [ ] 

@@ -1,4 +1,4 @@
-[[RhyGen]]
+[[Rhygen Firmware]]
 
 The issue with parquet files is that you cannot append to them at the end just like you can with a csv or a txt. It is so by design, since it is meant to be an immutable columnar file, and is designed to be Write Once, Read Many (WORM) kind of a file for big datasets and their analysis. 
 

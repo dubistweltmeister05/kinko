@@ -1,4 +1,4 @@
-[[RhyGen]]
+[[Rhygen Firmware]]
 
 ![[SMS_Utility_Architecture.excalidraw]]
 

@@ -1,3 +1,4 @@
+[[Rhygen Server]]
 1.  **Domain.** A new domain or a subdomain of one you already own? Is DNS in Route 53 okay? Who holds the registrar account?
    We can go for a new domain. I shall make a registrar account via cloudflare's service. 
    

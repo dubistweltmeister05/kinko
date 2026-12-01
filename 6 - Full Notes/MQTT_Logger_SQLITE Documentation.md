@@ -1,4 +1,4 @@
-[[RhyGen]]
+[[Rhygen Firmware]]
 
 ![[mqtt_logger_sqlite_documentation]]
 ## decode_payload

@@ -1,4 +1,4 @@
-[[RhyGen]]
+[[Rhygen Firmware]] 
 
 ![[Screenshot_2026-06-20_12-21-56.png]]
 ## MCU 

@@ -1,4 +1,4 @@
-[[RhyGen]]
+[[Rhygen Firmware]]
 
 Here is my issue. I want you to refer the way CAN PAL has been written. In the I2C pal, there are some issues that I have. I want the pipelines to be as follows, regardless of the I2C device Being Master or Slave -
 

@@ -1,4 +1,4 @@
-[[RhyGen]]
+[[Rhygen Firmware]]
 ![[RTC_Timestamp_Flow.excalidraw]]
 
 The plan is really simple. We are using the 4G module to get the current time in Asia/Kolkata. Then, we call the RTC Set time function from the HAL ONCE, during the Initialization of the module. Then, in the logging task, we simply call the RTC get time function, and keep on timestamp-ing the log database. 

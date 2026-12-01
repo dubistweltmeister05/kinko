@@ -1,4 +1,4 @@
-[[RhyGen]]
+[[Rhygen Firmware]]
 
 ## Context of the operation
 We have to talk to only a single device for now, and we know exactly what we need to poll on the MFM. The slave ID shall be 0x01, and the underlying UART baud rate is 115200. I was earlier for a bunch of values that are spread out over a long interval - the voltages and currents being at the very beginning of the modbus map, and the power values being quite later. Now, my requirements boil down to simply caring about the power values of the MFM. Looking at the register map, the addresses to be checked are from 40043 to 40057. 

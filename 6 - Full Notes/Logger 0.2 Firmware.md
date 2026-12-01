@@ -1,4 +1,4 @@
-[[RhyGen]]
+[[Rhygen Firmware]]
 
 Right. Time to think and draw and do a bunch of research about the way things are supposed to be done for the next version of the logger.  As of now, I have a working J1939 and RS485 interface, and now what remains is the blackbox and the 4G connectivity. I need to come up with a structure to interface and integrate these two with the logger - keeping the firmware ready as the hardware guys do their jobs. 
 

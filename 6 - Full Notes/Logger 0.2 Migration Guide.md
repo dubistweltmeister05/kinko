@@ -1,3 +1,4 @@
+[[Rhygen Firmware]]
 # 1. Mark the final 0.1 state
 ```
 git tag -a v0.1-final -m "Final state of logger 0.1"

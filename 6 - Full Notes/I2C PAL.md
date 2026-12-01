@@ -1,4 +1,4 @@
-[[RhyGen]]
+[[Rhygen Firmware]]
 
 ![[i2c_pal.excalidraw]]
 
