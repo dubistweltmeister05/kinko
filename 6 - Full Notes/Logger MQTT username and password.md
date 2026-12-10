@@ -154,3 +154,17 @@ Wipes the store. `CFG CLEAR YES` calls it.
 3. **Reset `s_creds`:** passwords zeroed, both slots invalid, active slot A, `pending` false, `current` `CREDS_SLOT_NONE`.
 
 The app then passes an empty password to the driver and asks for a reconnect. The logger drops the broker connection and holds before QMTOPEN with `creds: NONE` until a new password arrives.
+
+ID
+625331CE
+
+Password
+efac35ab506bf30ca5dc3f12bcce7746
+
+
+AWS_PROFILE=rhygen uv run provision --ssm-param /rhygen/secrets/device-key \
+  add 625331CE --name "Bench logger 1" --firmware vnext --site "Bench, office" \
+  --out ~/login-625331CE.json
+
+AWS Instance ID
+i-025a0f2b17ac8d72e

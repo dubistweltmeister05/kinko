@@ -3,7 +3,7 @@
 30th Nov - multiple initial runs with no log files
 2 Nov - Sudden reset of local_time at row index 333220
 3 Nov - Local time abnormality at row index 156100
-
+23rd Nov - row index 332239 and ahead. The time_local decreases. Time local, Log time, and Rx Time has diverged 
 ## Command to pull logs from the Server to the laptop
 ```
 scp -i ~/.ssh/work-001.pem -r \
