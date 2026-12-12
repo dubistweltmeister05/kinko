@@ -1,0 +1,16 @@
+[[Rhygen Firmware]]
+[[Twitter Posting]]
+
+Asynchronicity in Microcontrollers is the holy-grail that embedded firmware aspires to achieve, and for a good reason to be honest. Say that you spawn a thousand subroutines, or threads, and a few of them are dependent on the result produced by some other entity. If they were blocking on the processor, your application design is cooked. Straight up. But if there were an entity that can check, acknowledge, store and re-visit the state of these threads or processes, or routines, instead of letting one sit on the processor, waiting for an input - well, that's kinda useful, ain't it?
+
+Now, in resource rich compute environments, like the processor that sits in your laptop or even your phone, that is taken care by the scheduler, of whatever OS that you are running on your machine. But in resource constrained environments, you are not afforded that luxury. But then again, innovation has seldom been born when resources were plenty and luxury could have been afforded!
+
+But here's the catch: not every microcontroller has the resources to comfortably accommodate an RTOS. Sometimes you have a few kilobytes of RAM, limited flash, and a processor that barely has enough horsepower to run your application logic. Yet, almost every remotely capable MCU can handle interrupts, maintain a few statically allocated ringbuffers, and execute a simple state machine.
+
+And that's where things get interesting. You don't necessarily need an RTOS to build asynchronous firmware. You need a way to decouple the initiation of an operation from its completion, maintain its state, and revisit it when the hardware signals that something has happened.
+
+A common work around in low level software for this, is to have ringbuffers of objects, specific to each peripheral that you are working with. Say a CAN peripheral, or an SD card, or even a simple GPIO - we usually create abstraction structures that encapsulate the peripheral constants and information, along with callback implementations for interrupt / DMA, and a few other pieces of information for state management if needed. Then, we create a ringbuffer for our abstractions, and configure the callbacks to deal with these ringbuffers. For example, I shall have a transmit and receive ringbuffer for a UART peripheral. The application shall simply push to the ringbuffer, and forget about it. Under the callbacks that we have set up, we shall pop the ringbuffer, and initiate the transmission on the hardware. The reception, should it be configured as interrupt or DMA, shall have it's own HAL callbacks, which shall be routed to our application level callback. Here, we simply push to the RX ringbuffer in the interrupt or DMA handler, and the app callback shall simply pop from the Rx ring-buffer. 
+
+All of this is done, to automate as much as we can on the MCU - so that it shall have bandwidth left on itself to do what it does best - process information. It shall run control loops, calculate filter responses, and whatever else that we need it to process, instead of caring about the peripheral accesses and managing things that are not core to the functionality!
+
+Pretty neat design IMO..
