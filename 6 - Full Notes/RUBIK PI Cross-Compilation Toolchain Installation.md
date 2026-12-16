@@ -1,4 +1,4 @@
-
+[[Vicharak]]
 
 ## error - During a Yocto build for Rubik Pi on modern systems (e.g., Ubuntu 24.04 with Linux 6.6+), you may encounter:
 

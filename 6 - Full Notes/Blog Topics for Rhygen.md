@@ -3,7 +3,8 @@ The broad topics shall be as - Narrative Builders, Technical Writing, Anecdotal,
 # Narrative Builders
 - [ ] The Energy Sector and the core purpose for our tech.
 - [ ] Quantifying the impact of optimizing fuel consumption - Transport feet operations. 
-- [ ] 
+- [ ] Hybridization - The sure-shot method to achieve the looming emission regulations. 
+- [ ] Why adopt hybrid vehicles and not Pure electric? Economics, Chemistry, and Supply Chains.
 
 ---
 # Technical Writing
