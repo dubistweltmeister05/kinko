@@ -38,14 +38,14 @@ Electric trucks reached 9% of global truck sales in 2025, but China made over 90
 
 ### A2. The companies that didn't make it
 
-| Company | When | What it made | What went wrong |
-|---|---|---|---|
-| Volta Trucks (Sweden/UK) | Oct 2023 | 16-tonne urban e-truck | Its battery supplier, Proterra, failed and it fell short of production targets [9] |
-| Quantron (Germany) | Oct 2024 | Fuel-cell trucks | Sought court protection [10] |
-| Tevva (UK) | 2024 | Battery and hydrogen trucks | Shut down entirely [10] |
-| Lion Electric (Canada/US) | Dec 2024 | Battery trucks and school buses | Delays in subsidy programmes; missed loan covenant deadlines [7, 8] |
-| Hyzon (US) | Dec 2024 | Fuel-cell trucks | Could not raise more money; unsure whether California's voucher subsidies would continue [7] |
-| Nikola (US) | Feb 2025 | Battery and fuel-cell trucks | Founder's fraud; lost hundreds of thousands of dollars on every truck it sold; fleets would not buy while borrowing costs were high [6] |
+| Company                   | When     | What it made                    | What went wrong                                                                                                                         |
+| ------------------------- | -------- | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Volta Trucks (Sweden/UK)  | Oct 2023 | 16-tonne urban e-truck          | Its battery supplier, Proterra, failed and it fell short of production targets [9]                                                      |
+| Quantron (Germany)        | Oct 2024 | Fuel-cell trucks                | Sought court protection [10]                                                                                                            |
+| Tevva (UK)                | 2024     | Battery and hydrogen trucks     | Shut down entirely [10]                                                                                                                 |
+| Lion Electric (Canada/US) | Dec 2024 | Battery trucks and school buses | Delays in subsidy programmes; missed loan covenant deadlines [7, 8]                                                                     |
+| Hyzon (US)                | Dec 2024 | Fuel-cell trucks                | Could not raise more money; unsure whether California's voucher subsidies would continue [7]                                            |
+| Nikola (US)               | Feb 2025 | Battery and fuel-cell trucks    | Founder's fraud; lost hundreds of thousands of dollars on every truck it sold; fleets would not buy while borrowing costs were high [6] |
 
 Large manufacturers have pulled back too. Daimler Truck pushed series production of its hydrogen truck from 2027 to the early 2030s, because refuelling stations were being built far more slowly than planned [12]. Hydrogen trucks faced the same problem as battery trucks, but worse: no infrastructure, so no customers. Four hydrogen-truck start-ups went under or stopped operating in the six months to April 2025 [11].
 
